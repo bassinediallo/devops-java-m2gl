@@ -795,3 +795,10 @@ Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'b
 	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.4.jar:6.1.4]
 	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137) ~[spring-tx-6.1.4.jar:6.1.4]
 	... 162 more
+2026-03-18 17:53:23 [http-nio-8080-exec-6] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:23 [http-nio-8080-exec-6] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:34 [http-nio-8080-exec-7] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:34 [http-nio-8080-exec-7] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:41 [http-nio-8080-exec-8] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:41 [http-nio-8080-exec-8] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 23:48:42 [http-nio-8080-exec-2] ERROR com.groupeisi.company.achatenlignems.security.JwtAuthenticationFilter - Impossible de définir l'authentification : Illegal base64url character: ' '

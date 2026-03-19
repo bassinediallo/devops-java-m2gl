@@ -2189,3 +2189,215 @@ Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'b
 2026-03-18 17:47:17 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-03-18 17:47:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
 2026-03-18 17:47:17 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-03-18 17:49:23 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-18 17:49:23 [restartedMain] INFO  com.groupeisi.company.achatenlignems.AchatEnLigneMsApplication - Starting AchatEnLigneMsApplication using Java 17.0.9 with PID 22356 (C:\DEVOIR_VAGRANT\devops-java-m2gl\target\classes started by dell in C:\DEVOIR_VAGRANT\devops-java-m2gl)
+2026-03-18 17:49:23 [restartedMain] DEBUG com.groupeisi.company.achatenlignems.AchatEnLigneMsApplication - Running with Spring Boot v3.2.3, Spring v6.1.4
+2026-03-18 17:49:23 [restartedMain] INFO  com.groupeisi.company.achatenlignems.AchatEnLigneMsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-18 17:49:24 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-18 17:49:24 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 188 ms. Found 4 JPA repository interfaces.
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.groupeisi.company.achatenlignems.repository.AchatsRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.groupeisi.company.achatenlignems.repository.ProduitsRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.groupeisi.company.achatenlignems.repository.UserAccountRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.groupeisi.company.achatenlignems.repository.VentesRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-03-18 17:49:25 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-03-18 17:49:26 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-18 17:49:26 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-18 17:49:26 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-03-18 17:49:26 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-03-18 17:49:26 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-03-18 17:49:26 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2742 ms
+2026-03-18 17:49:27 [restartedMain] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-18 17:49:27 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-18 17:49:27 [restartedMain] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-18 17:49:27 [restartedMain] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-18 17:49:27 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-03-18 17:49:27 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42820fd4
+2026-03-18 17:49:27 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-18 17:49:27 [restartedMain] WARN  org.hibernate.dialect.Dialect - HHH000511: The 5.5.0 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-03-18 17:49:27 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-18 17:49:29 [restartedMain] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-18 17:49:29 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-18 17:49:30 [restartedMain] DEBUG com.groupeisi.company.achatenlignems.security.JwtAuthenticationFilter - Filter 'jwtAuthenticationFilter' configured for use
+2026-03-18 17:49:30 [restartedMain] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-18 17:49:31 [restartedMain] INFO  org.springframework.security.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6748c005, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2adc4129, org.springframework.security.web.context.SecurityContextHolderFilter@55508387, org.springframework.security.web.header.HeaderWriterFilter@2c52253c, org.springframework.web.filter.CorsFilter@6a2ea8f7, org.springframework.security.web.authentication.logout.LogoutFilter@53b4c0e4, com.groupeisi.company.achatenlignems.security.JwtAuthenticationFilter@56f88340, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5a20e52, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4eba3290, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2dcfd468, org.springframework.security.web.session.SessionManagementFilter@869ca76, org.springframework.security.web.access.ExceptionTranslationFilter@67d47ad0, org.springframework.security.web.access.intercept.AuthorizationFilter@7b95c11]
+2026-03-18 17:49:31 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-03-18 17:49:31 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-18 17:49:31 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-03-18 17:49:31 [restartedMain] INFO  com.groupeisi.company.achatenlignems.AchatEnLigneMsApplication - Started AchatEnLigneMsApplication in 8.938 seconds (process running for 10.071)
+2026-03-18 17:49:55 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-18 17:49:55 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-18 17:49:55 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 29 ms
+2026-03-18 17:49:57 [http-nio-8080-exec-9] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 689 ms
+2026-03-18 17:50:41 [http-nio-8080-exec-1] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.register() with argument[s] = [com.groupeisi.company.achatenlignems.dto.UserAccountDTO@70e9034f]
+2026-03-18 17:50:42 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=? 
+    limit
+        ?
+2026-03-18 17:50:42 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_accounts
+        (email, password, role) 
+    values
+        (?, ?, ?)
+2026-03-18 17:50:43 [http-nio-8080-exec-1] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Exit: com.groupeisi.company.achatenlignems.controller.AuthController.register() with result = <201 CREATED Created,com.groupeisi.company.achatenlignems.dto.UserAccountDTO@e624ffb,[]>
+2026-03-18 17:53:23 [http-nio-8080-exec-6] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.register() with argument[s] = [com.groupeisi.company.achatenlignems.dto.UserAccountDTO@347802a0]
+2026-03-18 17:53:23 [http-nio-8080-exec-6] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=? 
+    limit
+        ?
+2026-03-18 17:53:23 [http-nio-8080-exec-6] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:23 [http-nio-8080-exec-6] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:23 [http-nio-8080-exec-6] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [ResourceAlreadyExistsException()]
+2026-03-18 17:53:34 [http-nio-8080-exec-7] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.register() with argument[s] = [com.groupeisi.company.achatenlignems.dto.UserAccountDTO@67058c86]
+2026-03-18 17:53:34 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=? 
+    limit
+        ?
+2026-03-18 17:53:34 [http-nio-8080-exec-7] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:34 [http-nio-8080-exec-7] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:34 [http-nio-8080-exec-7] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [ResourceAlreadyExistsException()]
+2026-03-18 17:53:41 [http-nio-8080-exec-8] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.register() with argument[s] = [com.groupeisi.company.achatenlignems.dto.UserAccountDTO@7dc69c12]
+2026-03-18 17:53:41 [http-nio-8080-exec-8] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=? 
+    limit
+        ?
+2026-03-18 17:53:41 [http-nio-8080-exec-8] ERROR com.groupeisi.company.achatenlignems.config.LoggingAspect - Exception in com.groupeisi.company.achatenlignems.controller.AuthController.register() with message = Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:41 [http-nio-8080-exec-8] ERROR com.groupeisi.company.achatenlignems.exception.GlobalExceptionHandler - [EXCEPTION] ResourceAlreadyExistsException : Un utilisateur avec cet email existe d?j? : bassine2@test.com
+2026-03-18 17:53:41 [http-nio-8080-exec-8] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [ResourceAlreadyExistsException()]
+2026-03-18 17:53:56 [http-nio-8080-exec-10] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.register() with argument[s] = [com.groupeisi.company.achatenlignems.dto.UserAccountDTO@7f5532ab]
+2026-03-18 17:53:56 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=? 
+    limit
+        ?
+2026-03-18 17:53:56 [http-nio-8080-exec-10] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_accounts
+        (email, password, role) 
+    values
+        (?, ?, ?)
+2026-03-18 17:53:56 [http-nio-8080-exec-10] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Exit: com.groupeisi.company.achatenlignems.controller.AuthController.register() with result = <201 CREATED Created,com.groupeisi.company.achatenlignems.dto.UserAccountDTO@310aac57,[]>
+2026-03-18 23:38:53 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h44m55s201ms226µs300ns).
+2026-03-18 23:44:10 [http-nio-8080-exec-1] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.AuthController.login() with argument[s] = [LoginRequest(email=bassine3@test.com, password=password123)]
+2026-03-18 23:44:11 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=?
+2026-03-18 23:44:11 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=?
+2026-03-18 23:44:11 [http-nio-8080-exec-1] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Exit: com.groupeisi.company.achatenlignems.controller.AuthController.login() with result = <200 OK OK,JwtResponse(token=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJiYXNzaW5lM0B0ZXN0LmNvbSIsImlhdCI6MTc3Mzg3NzQ1MSwiZXhwIjoxNzczOTYzODUxfQ.L3v-So7-jRqw_H9Dn7Euy8oowdovzgboK-w_SGHsAWm-slSxWRv4LDKy4Q4Xss_MVXOqNEVFhN2NZ8Wlwn-8mw, type=Bearer, userId=4, email=bassine3@test.com, role=USER),[]>
+2026-03-18 23:48:42 [http-nio-8080-exec-2] ERROR com.groupeisi.company.achatenlignems.security.JwtAuthenticationFilter - Impossible de définir l'authentification : Illegal base64url character: ' '
+2026-03-18 23:50:12 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=?
+2026-03-18 23:50:12 [http-nio-8080-exec-4] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.ProduitsController.create() with argument[s] = [com.groupeisi.company.achatenlignems.dto.ProduitsDTO@65cef096]
+2026-03-18 23:50:12 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.id 
+    from
+        produits p1_0 
+    where
+        p1_0.ref=? 
+    limit
+        ?
+2026-03-18 23:50:12 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.id=?
+2026-03-18 23:50:12 [http-nio-8080-exec-4] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        produits
+        (name, ref, stock, user_id) 
+    values
+        (?, ?, ?, ?)
+2026-03-18 23:50:13 [http-nio-8080-exec-4] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Exit: com.groupeisi.company.achatenlignems.controller.ProduitsController.create() with result = <201 CREATED Created,com.groupeisi.company.achatenlignems.dto.ProduitsDTO@37b0251c,[]>
+2026-03-18 23:52:17 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.email=?
+2026-03-18 23:52:18 [http-nio-8080-exec-7] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Enter: com.groupeisi.company.achatenlignems.controller.ProduitsController.findAll() with argument[s] = []
+2026-03-18 23:52:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.name,
+        p1_0.ref,
+        p1_0.stock,
+        p1_0.user_id 
+    from
+        produits p1_0
+2026-03-18 23:52:18 [http-nio-8080-exec-7] DEBUG org.hibernate.SQL - 
+    select
+        ua1_0.id,
+        ua1_0.email,
+        ua1_0.password,
+        ua1_0.role 
+    from
+        user_accounts ua1_0 
+    where
+        ua1_0.id=?
+2026-03-18 23:52:19 [http-nio-8080-exec-7] DEBUG com.groupeisi.company.achatenlignems.config.LoggingAspect - Exit: com.groupeisi.company.achatenlignems.controller.ProduitsController.findAll() with result = <200 OK OK,[com.groupeisi.company.achatenlignems.dto.ProduitsDTO@7730237e],[]>
